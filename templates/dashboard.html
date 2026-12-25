@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<div id="dashboard" class="grid"><div class="skeleton-wrap" role="status"><span class="sr-only">Loading Home...</span>
+  <div class="skeleton hero" aria-hidden="true"></div><div class="skeleton row" aria-hidden="true"></div><div class="skeleton row" aria-hidden="true"></div></div></div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,3787 @@
+{
+ "about": "Written by tests/test_tracker.js. Demo transactions for a fixed date and the monthly totals tracker-core.js builds from them.",
+ "today": "2026-12-24",
+ "seed": 2026,
+ "n_transactions": 468,
+ "transactions": [
+  {
+   "date": "2026-05-01",
+   "type": "expense",
+   "amount": 600,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-05-01",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-05-01",
+   "type": "expense",
+   "amount": 13.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-01",
+   "type": "expense",
+   "amount": 38.6,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-05-01",
+   "type": "expense",
+   "amount": 22,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-05-02",
+   "type": "expense",
+   "amount": 72.2,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-02",
+   "type": "expense",
+   "amount": 26,
+   "category": "Others"
+  },
+  {
+   "date": "2026-05-03",
+   "type": "expense",
+   "amount": 15.9,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-05-04",
+   "type": "expense",
+   "amount": 27.7,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-05-04",
+   "type": "expense",
+   "amount": 16,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-05",
+   "type": "expense",
+   "amount": 58,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-05-05",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-05-05",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-06",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-06",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-06",
+   "type": "expense",
+   "amount": 12.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-06",
+   "type": "expense",
+   "amount": 11,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-05-06",
+   "type": "expense",
+   "amount": 86.6,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-05-07",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-08",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-09",
+   "type": "expense",
+   "amount": 24.8,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-05-09",
+   "type": "expense",
+   "amount": 9,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-09",
+   "type": "expense",
+   "amount": 79.9,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-10",
+   "type": "expense",
+   "amount": 63.3,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-05-10",
+   "type": "expense",
+   "amount": 9.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-11",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-11",
+   "type": "expense",
+   "amount": 20,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-11",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-12",
+   "type": "expense",
+   "amount": 45,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-05-12",
+   "type": "expense",
+   "amount": 31.5,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-05-12",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-13",
+   "type": "income",
+   "amount": 300,
+   "category": "Other income"
+  },
+  {
+   "date": "2026-05-13",
+   "type": "expense",
+   "amount": 20,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-13",
+   "type": "expense",
+   "amount": 11,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-05-14",
+   "type": "expense",
+   "amount": 31.3,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-05-14",
+   "type": "expense",
+   "amount": 9,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-15",
+   "type": "expense",
+   "amount": 150,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-05-15",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-15",
+   "type": "expense",
+   "amount": 11,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-16",
+   "type": "expense",
+   "amount": 54.7,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-16",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-17",
+   "type": "expense",
+   "amount": 21,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-18",
+   "type": "expense",
+   "amount": 9,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-18",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-18",
+   "type": "expense",
+   "amount": 55,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-05-19",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-19",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-19",
+   "type": "expense",
+   "amount": 159.5,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-05-20",
+   "type": "expense",
+   "amount": 8.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-21",
+   "type": "expense",
+   "amount": 9.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-21",
+   "type": "expense",
+   "amount": 20,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-22",
+   "type": "expense",
+   "amount": 12.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-23",
+   "type": "expense",
+   "amount": 20,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-23",
+   "type": "expense",
+   "amount": 78.9,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-25",
+   "type": "income",
+   "amount": 3200,
+   "category": "Salary"
+  },
+  {
+   "date": "2026-05-25",
+   "type": "expense",
+   "amount": 21,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-25",
+   "type": "expense",
+   "amount": 90.8,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-05-26",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-26",
+   "type": "expense",
+   "amount": 300,
+   "category": "Others"
+  },
+  {
+   "date": "2026-05-27",
+   "type": "expense",
+   "amount": 9,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-05-28",
+   "type": "expense",
+   "amount": 17.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-29",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-30",
+   "type": "expense",
+   "amount": 12.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-05-30",
+   "type": "expense",
+   "amount": 51,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-01",
+   "type": "expense",
+   "amount": 600,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-06-01",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-06-01",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-01",
+   "type": "expense",
+   "amount": 16.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-02",
+   "type": "expense",
+   "amount": 20.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-02",
+   "type": "expense",
+   "amount": 144,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-06-03",
+   "type": "expense",
+   "amount": 14,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-03",
+   "type": "expense",
+   "amount": 15.9,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-06-04",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-05",
+   "type": "expense",
+   "amount": 58,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-06-06",
+   "type": "income",
+   "amount": 370,
+   "category": "Other income"
+  },
+  {
+   "date": "2026-06-06",
+   "type": "expense",
+   "amount": 90.9,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-08",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-08",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-09",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-10",
+   "type": "expense",
+   "amount": 71.2,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-06-10",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-10",
+   "type": "expense",
+   "amount": 15.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-12",
+   "type": "expense",
+   "amount": 45,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-06-12",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-12",
+   "type": "expense",
+   "amount": 21.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-13",
+   "type": "expense",
+   "amount": 20,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-13",
+   "type": "expense",
+   "amount": 82.6,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-15",
+   "type": "expense",
+   "amount": 150,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-06-15",
+   "type": "expense",
+   "amount": 18,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-16",
+   "type": "expense",
+   "amount": 19,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-17",
+   "type": "expense",
+   "amount": 15.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-17",
+   "type": "expense",
+   "amount": 10,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-06-18",
+   "type": "expense",
+   "amount": 55,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-06-19",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-19",
+   "type": "expense",
+   "amount": 15,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-20",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-06-20",
+   "type": "expense",
+   "amount": 18.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-20",
+   "type": "expense",
+   "amount": 62.4,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-22",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-22",
+   "type": "expense",
+   "amount": 25,
+   "category": "Others"
+  },
+  {
+   "date": "2026-06-24",
+   "type": "expense",
+   "amount": 12.9,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-06-24",
+   "type": "expense",
+   "amount": 9,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-06-24",
+   "type": "expense",
+   "amount": 121.7,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-06-25",
+   "type": "income",
+   "amount": 3200,
+   "category": "Salary"
+  },
+  {
+   "date": "2026-06-25",
+   "type": "expense",
+   "amount": 12.6,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-06-25",
+   "type": "expense",
+   "amount": 15,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-25",
+   "type": "expense",
+   "amount": 12.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-26",
+   "type": "expense",
+   "amount": 18.5,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-06-26",
+   "type": "expense",
+   "amount": 8.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-26",
+   "type": "expense",
+   "amount": 300,
+   "category": "Others"
+  },
+  {
+   "date": "2026-06-27",
+   "type": "expense",
+   "amount": 49.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-28",
+   "type": "expense",
+   "amount": 12.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-30",
+   "type": "expense",
+   "amount": 13.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-06-30",
+   "type": "expense",
+   "amount": 140,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-07-01",
+   "type": "expense",
+   "amount": 600,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-07-01",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-07-01",
+   "type": "expense",
+   "amount": 9,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-01",
+   "type": "expense",
+   "amount": 9.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-01",
+   "type": "expense",
+   "amount": 10,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-07-02",
+   "type": "expense",
+   "amount": 11,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-02",
+   "type": "expense",
+   "amount": 17.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-02",
+   "type": "expense",
+   "amount": 118,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-07-03",
+   "type": "expense",
+   "amount": 12.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-03",
+   "type": "expense",
+   "amount": 19,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-03",
+   "type": "expense",
+   "amount": 15.9,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-07-04",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-04",
+   "type": "expense",
+   "amount": 55,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-05",
+   "type": "expense",
+   "amount": 58,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-07-05",
+   "type": "expense",
+   "amount": 20.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-06",
+   "type": "expense",
+   "amount": 30.6,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-07-06",
+   "type": "expense",
+   "amount": 18.2,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-07-06",
+   "type": "expense",
+   "amount": 17.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-06",
+   "type": "expense",
+   "amount": 81.2,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-07-07",
+   "type": "expense",
+   "amount": 13.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-07",
+   "type": "expense",
+   "amount": 9.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-08",
+   "type": "expense",
+   "amount": 15.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-10",
+   "type": "expense",
+   "amount": 44,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-07-10",
+   "type": "expense",
+   "amount": 15,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-10",
+   "type": "expense",
+   "amount": 19,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-11",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-07-11",
+   "type": "expense",
+   "amount": 85.4,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-12",
+   "type": "expense",
+   "amount": 45,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-07-12",
+   "type": "expense",
+   "amount": 19.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-12",
+   "type": "expense",
+   "amount": 53.4,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-07-14",
+   "type": "expense",
+   "amount": 23.2,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-07-14",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-14",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-15",
+   "type": "expense",
+   "amount": 150,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-07-15",
+   "type": "expense",
+   "amount": 11,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-16",
+   "type": "expense",
+   "amount": 8.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-18",
+   "type": "expense",
+   "amount": 67.9,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-18",
+   "type": "expense",
+   "amount": 55,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-07-20",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-21",
+   "type": "expense",
+   "amount": 31.6,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-07-22",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-22",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-22",
+   "type": "expense",
+   "amount": 8,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-07-24",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-25",
+   "type": "income",
+   "amount": 3200,
+   "category": "Salary"
+  },
+  {
+   "date": "2026-07-25",
+   "type": "expense",
+   "amount": 84.1,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-26",
+   "type": "expense",
+   "amount": 31,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-07-26",
+   "type": "expense",
+   "amount": 300,
+   "category": "Others"
+  },
+  {
+   "date": "2026-07-27",
+   "type": "expense",
+   "amount": 12.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-28",
+   "type": "expense",
+   "amount": 9,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-29",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-30",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-30",
+   "type": "expense",
+   "amount": 16.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-07-31",
+   "type": "expense",
+   "amount": 21.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-01",
+   "type": "expense",
+   "amount": 600,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-08-01",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-08-01",
+   "type": "expense",
+   "amount": 93.8,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-02",
+   "type": "expense",
+   "amount": 21,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-03",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-03",
+   "type": "expense",
+   "amount": 15.9,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-08-04",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-04",
+   "type": "expense",
+   "amount": 19,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-04",
+   "type": "expense",
+   "amount": 27,
+   "category": "Others"
+  },
+  {
+   "date": "2026-08-05",
+   "type": "expense",
+   "amount": 58,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-08-05",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-05",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-05",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-05",
+   "type": "expense",
+   "amount": 11,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-08-06",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-07",
+   "type": "expense",
+   "amount": 21.8,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-08-07",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-07",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-07",
+   "type": "expense",
+   "amount": 65,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-08-08",
+   "type": "expense",
+   "amount": 9.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-08",
+   "type": "expense",
+   "amount": 68.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-08",
+   "type": "expense",
+   "amount": 59.9,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-08-09",
+   "type": "expense",
+   "amount": 14,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-10",
+   "type": "expense",
+   "amount": 79.7,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-08-11",
+   "type": "expense",
+   "amount": 31.1,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-08-12",
+   "type": "expense",
+   "amount": 45,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-08-12",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-12",
+   "type": "expense",
+   "amount": 8,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-08-13",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-13",
+   "type": "expense",
+   "amount": 180,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-08-14",
+   "type": "expense",
+   "amount": 15.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-15",
+   "type": "expense",
+   "amount": 150,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-08-15",
+   "type": "expense",
+   "amount": 92.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-16",
+   "type": "expense",
+   "amount": 150,
+   "category": "Others"
+  },
+  {
+   "date": "2026-08-17",
+   "type": "expense",
+   "amount": 17.4,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-08-17",
+   "type": "expense",
+   "amount": 13.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-18",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-18",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-18",
+   "type": "expense",
+   "amount": 55,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-08-19",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-08-19",
+   "type": "expense",
+   "amount": 15.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-19",
+   "type": "expense",
+   "amount": 11,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-08-20",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-21",
+   "type": "expense",
+   "amount": 28.8,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-08-21",
+   "type": "expense",
+   "amount": 30.2,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-08-22",
+   "type": "expense",
+   "amount": 49.7,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-23",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-24",
+   "type": "expense",
+   "amount": 31.6,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-08-24",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-24",
+   "type": "expense",
+   "amount": 19.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-24",
+   "type": "expense",
+   "amount": 61.6,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-08-25",
+   "type": "income",
+   "amount": 3200,
+   "category": "Salary"
+  },
+  {
+   "date": "2026-08-25",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-26",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-26",
+   "type": "expense",
+   "amount": 19.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-26",
+   "type": "expense",
+   "amount": 300,
+   "category": "Others"
+  },
+  {
+   "date": "2026-08-27",
+   "type": "expense",
+   "amount": 12.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-27",
+   "type": "expense",
+   "amount": 16,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-28",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-28",
+   "type": "expense",
+   "amount": 21,
+   "category": "Food"
+  },
+  {
+   "date": "2026-08-29",
+   "type": "expense",
+   "amount": 80,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-01",
+   "type": "expense",
+   "amount": 600,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-09-01",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-09-01",
+   "type": "expense",
+   "amount": 15.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-01",
+   "type": "expense",
+   "amount": 133.8,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-09-01",
+   "type": "expense",
+   "amount": 156.3,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-09-02",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-02",
+   "type": "expense",
+   "amount": 12,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-09-03",
+   "type": "expense",
+   "amount": 16,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-03",
+   "type": "expense",
+   "amount": 15.9,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-09-04",
+   "type": "expense",
+   "amount": 9.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-05",
+   "type": "expense",
+   "amount": 58,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-09-05",
+   "type": "expense",
+   "amount": 88.6,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-07",
+   "type": "expense",
+   "amount": 18.9,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-09-07",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-08",
+   "type": "expense",
+   "amount": 23.8,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-09-08",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-08",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-09",
+   "type": "expense",
+   "amount": 15.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-10",
+   "type": "expense",
+   "amount": 71.4,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-09-10",
+   "type": "expense",
+   "amount": 11,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-10",
+   "type": "expense",
+   "amount": 17.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-10",
+   "type": "expense",
+   "amount": 35,
+   "category": "Others"
+  },
+  {
+   "date": "2026-09-11",
+   "type": "expense",
+   "amount": 12,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-09-11",
+   "type": "expense",
+   "amount": 14,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-12",
+   "type": "expense",
+   "amount": 45,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-09-12",
+   "type": "expense",
+   "amount": 20,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-12",
+   "type": "expense",
+   "amount": 72,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-13",
+   "type": "expense",
+   "amount": 19,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-14",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-09-14",
+   "type": "expense",
+   "amount": 13.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-15",
+   "type": "expense",
+   "amount": 150,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-09-15",
+   "type": "expense",
+   "amount": 16,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-16",
+   "type": "expense",
+   "amount": 12,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-09-16",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-16",
+   "type": "expense",
+   "amount": 15,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-16",
+   "type": "expense",
+   "amount": 9,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-09-17",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-17",
+   "type": "expense",
+   "amount": 118,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-09-18",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-18",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-18",
+   "type": "expense",
+   "amount": 55,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-09-19",
+   "type": "expense",
+   "amount": 83.1,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-21",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-21",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-22",
+   "type": "expense",
+   "amount": 13.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-22",
+   "type": "expense",
+   "amount": 18.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-22",
+   "type": "expense",
+   "amount": 122.1,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-09-22",
+   "type": "expense",
+   "amount": 28,
+   "category": "Others"
+  },
+  {
+   "date": "2026-09-23",
+   "type": "expense",
+   "amount": 14,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-23",
+   "type": "expense",
+   "amount": 10,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-09-24",
+   "type": "expense",
+   "amount": 9.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-24",
+   "type": "expense",
+   "amount": 18,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-24",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-25",
+   "type": "income",
+   "amount": 3200,
+   "category": "Salary"
+  },
+  {
+   "date": "2026-09-25",
+   "type": "expense",
+   "amount": 15.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-25",
+   "type": "expense",
+   "amount": 20.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-26",
+   "type": "expense",
+   "amount": 30,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-09-26",
+   "type": "expense",
+   "amount": 65.6,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-26",
+   "type": "expense",
+   "amount": 300,
+   "category": "Others"
+  },
+  {
+   "date": "2026-09-27",
+   "type": "expense",
+   "amount": 16,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-28",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-29",
+   "type": "expense",
+   "amount": 15.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-29",
+   "type": "expense",
+   "amount": 21,
+   "category": "Food"
+  },
+  {
+   "date": "2026-09-29",
+   "type": "expense",
+   "amount": 137.2,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "expense",
+   "amount": 18.6,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-01",
+   "type": "expense",
+   "amount": 600,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-10-01",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-10-01",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-02",
+   "type": "expense",
+   "amount": 20,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-10-02",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-02",
+   "type": "expense",
+   "amount": 26,
+   "category": "Others"
+  },
+  {
+   "date": "2026-10-03",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-03",
+   "type": "expense",
+   "amount": 45.2,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-03",
+   "type": "expense",
+   "amount": 15.9,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-10-04",
+   "type": "expense",
+   "amount": 31.8,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-10-04",
+   "type": "expense",
+   "amount": 15,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-04",
+   "type": "expense",
+   "amount": 132.2,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-10-05",
+   "type": "expense",
+   "amount": 58,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-10-05",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-05",
+   "type": "expense",
+   "amount": 9.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-06",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-07",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-07",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-07",
+   "type": "expense",
+   "amount": 8,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-10-08",
+   "type": "expense",
+   "amount": 15,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-08",
+   "type": "expense",
+   "amount": 17.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-09",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-10-09",
+   "type": "expense",
+   "amount": 9,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-10",
+   "type": "expense",
+   "amount": 74.2,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-10-10",
+   "type": "expense",
+   "amount": 14,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-10",
+   "type": "expense",
+   "amount": 75.6,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-10",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-11",
+   "type": "expense",
+   "amount": 15,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-12",
+   "type": "expense",
+   "amount": 45,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-10-12",
+   "type": "expense",
+   "amount": 9,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-12",
+   "type": "expense",
+   "amount": 11,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-12",
+   "type": "expense",
+   "amount": 45,
+   "category": "Others"
+  },
+  {
+   "date": "2026-10-13",
+   "type": "expense",
+   "amount": 20,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-14",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-14",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-14",
+   "type": "expense",
+   "amount": 8,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-10-15",
+   "type": "income",
+   "amount": 200,
+   "category": "Other income"
+  },
+  {
+   "date": "2026-10-15",
+   "type": "expense",
+   "amount": 150,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-10-15",
+   "type": "expense",
+   "amount": 31.8,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-10-15",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-16",
+   "type": "expense",
+   "amount": 17.3,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-10-16",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-16",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-17",
+   "type": "expense",
+   "amount": 16.9,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-10-17",
+   "type": "expense",
+   "amount": 17.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-17",
+   "type": "expense",
+   "amount": 72.1,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-18",
+   "type": "expense",
+   "amount": 17,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-18",
+   "type": "expense",
+   "amount": 55,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-10-20",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-20",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-20",
+   "type": "expense",
+   "amount": 85,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-10-21",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-21",
+   "type": "expense",
+   "amount": 32.6,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-10-22",
+   "type": "expense",
+   "amount": 16,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-22",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-22",
+   "type": "expense",
+   "amount": 131.9,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-10-23",
+   "type": "expense",
+   "amount": 15,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-24",
+   "type": "expense",
+   "amount": 50.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-25",
+   "type": "income",
+   "amount": 3200,
+   "category": "Salary"
+  },
+  {
+   "date": "2026-10-26",
+   "type": "expense",
+   "amount": 300,
+   "category": "Others"
+  },
+  {
+   "date": "2026-10-27",
+   "type": "expense",
+   "amount": 9,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-28",
+   "type": "expense",
+   "amount": 8.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-28",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-29",
+   "type": "expense",
+   "amount": 8.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-30",
+   "type": "expense",
+   "amount": 12.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-10-31",
+   "type": "expense",
+   "amount": 66.1,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-01",
+   "type": "expense",
+   "amount": 600,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-11-01",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-11-01",
+   "type": "expense",
+   "amount": 20.8,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-11-01",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-01",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-01",
+   "type": "expense",
+   "amount": 103.4,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-11-02",
+   "type": "expense",
+   "amount": 31.5,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-11-02",
+   "type": "expense",
+   "amount": 8.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-02",
+   "type": "expense",
+   "amount": 14,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-03",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-03",
+   "type": "expense",
+   "amount": 19.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-03",
+   "type": "expense",
+   "amount": 147.1,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-11-03",
+   "type": "expense",
+   "amount": 15.9,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-11-04",
+   "type": "expense",
+   "amount": 20,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-04",
+   "type": "expense",
+   "amount": 20,
+   "category": "Others"
+  },
+  {
+   "date": "2026-11-05",
+   "type": "expense",
+   "amount": 58,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-11-05",
+   "type": "expense",
+   "amount": 8.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-05",
+   "type": "expense",
+   "amount": 14,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-06",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-07",
+   "type": "expense",
+   "amount": 73.6,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-08",
+   "type": "expense",
+   "amount": 17,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-08",
+   "type": "expense",
+   "amount": 65.9,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-11-09",
+   "type": "expense",
+   "amount": 16,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-09",
+   "type": "expense",
+   "amount": 19,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-10",
+   "type": "expense",
+   "amount": 65.8,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-11-10",
+   "type": "expense",
+   "amount": 16.3,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-11-10",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-11",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-12",
+   "type": "expense",
+   "amount": 45,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-11-12",
+   "type": "expense",
+   "amount": 19.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-14",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-14",
+   "type": "expense",
+   "amount": 84.6,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-14",
+   "type": "expense",
+   "amount": 104.1,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-11-15",
+   "type": "expense",
+   "amount": 150,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-11-15",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-11-15",
+   "type": "expense",
+   "amount": 17.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-16",
+   "type": "expense",
+   "amount": 15,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-16",
+   "type": "expense",
+   "amount": 9.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-16",
+   "type": "expense",
+   "amount": 13.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-17",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-18",
+   "type": "expense",
+   "amount": 14,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-18",
+   "type": "expense",
+   "amount": 55,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-11-19",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-20",
+   "type": "expense",
+   "amount": 14,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-21",
+   "type": "expense",
+   "amount": 45.6,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-23",
+   "type": "expense",
+   "amount": 30.2,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-11-25",
+   "type": "income",
+   "amount": 3200,
+   "category": "Salary"
+  },
+  {
+   "date": "2026-11-25",
+   "type": "expense",
+   "amount": 20,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-25",
+   "type": "expense",
+   "amount": 10,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-11-26",
+   "type": "expense",
+   "amount": 12.5,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-11-26",
+   "type": "expense",
+   "amount": 10.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-26",
+   "type": "expense",
+   "amount": 300,
+   "category": "Others"
+  },
+  {
+   "date": "2026-11-27",
+   "type": "expense",
+   "amount": 11,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-27",
+   "type": "expense",
+   "amount": 21.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "expense",
+   "amount": 82.3,
+   "category": "Food"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "expense",
+   "amount": 26.2,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "expense",
+   "amount": 600,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "expense",
+   "amount": 9.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "expense",
+   "amount": 14,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "expense",
+   "amount": 15.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "expense",
+   "amount": 15.9,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "expense",
+   "amount": 13.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "expense",
+   "amount": 20.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "expense",
+   "amount": 58,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "expense",
+   "amount": 57.6,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-06",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-07",
+   "type": "expense",
+   "amount": 12.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-07",
+   "type": "expense",
+   "amount": 21,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "expense",
+   "amount": 12.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "expense",
+   "amount": 11.5,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "expense",
+   "amount": 16,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "expense",
+   "amount": 16,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "expense",
+   "amount": 11,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "expense",
+   "amount": 71,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "expense",
+   "amount": 17,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "expense",
+   "amount": 92,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "expense",
+   "amount": 42.7,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "expense",
+   "amount": 15,
+   "category": "Others"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "expense",
+   "amount": 45,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "expense",
+   "amount": 9,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "expense",
+   "amount": 48.3,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "expense",
+   "amount": 12.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-13",
+   "type": "expense",
+   "amount": 9.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-14",
+   "type": "expense",
+   "amount": 13.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-14",
+   "type": "expense",
+   "amount": 18.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "expense",
+   "amount": 150,
+   "category": "Bills"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "expense",
+   "amount": 22.7,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "expense",
+   "amount": 13,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-16",
+   "type": "expense",
+   "amount": 16,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-16",
+   "type": "expense",
+   "amount": 14,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "expense",
+   "amount": 20.4,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "expense",
+   "amount": 18.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "expense",
+   "amount": 15.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "expense",
+   "amount": 20,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "expense",
+   "amount": 55,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "expense",
+   "amount": 50,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "expense",
+   "amount": 55.2,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "expense",
+   "amount": 9.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "expense",
+   "amount": 14.5,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "expense",
+   "amount": 24,
+   "category": "Entertainment"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "expense",
+   "amount": 12,
+   "category": "Food"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "expense",
+   "amount": 82.5,
+   "category": "Shopping"
+  },
+  {
+   "date": "2026-12-24",
+   "type": "expense",
+   "amount": 24,
+   "category": "Transport"
+  },
+  {
+   "date": "2026-12-24",
+   "type": "expense",
+   "amount": 10,
+   "category": "Food"
+  }
+ ],
+ "complete": [
+  {
+   "label": "May 2026",
+   "spend": 2741.2,
+   "income": 3500,
+   "n_spend_tx": 62,
+   "byCategory": {
+    "Food": 784.2,
+    "Transport": 215.3,
+    "Bills": 916.3,
+    "Shopping": 375.5,
+    "Entertainment": 123.9,
+    "Others": 326
+   }
+  },
+  {
+   "label": "Jun 2026",
+   "spend": 2542.7,
+   "income": 3570,
+   "n_spend_tx": 48,
+   "byCategory": {
+    "Food": 653.9,
+    "Transport": 144,
+    "Bills": 924.2,
+    "Shopping": 405.7,
+    "Entertainment": 89.9,
+    "Others": 325
+   }
+  },
+  {
+   "label": "Jul 2026",
+   "spend": 2457.5,
+   "income": 3200,
+   "n_spend_tx": 53,
+   "byCategory": {
+    "Food": 684.4,
+    "Transport": 203.6,
+    "Bills": 897,
+    "Shopping": 283.6,
+    "Entertainment": 88.9,
+    "Others": 300
+   }
+  },
+  {
+   "label": "Aug 2026",
+   "spend": 2940.5,
+   "income": 3200,
+   "n_spend_tx": 60,
+   "byCategory": {
+    "Food": 802.5,
+    "Transport": 440.9,
+    "Bills": 932.7,
+    "Shopping": 186.5,
+    "Entertainment": 100.9,
+    "Others": 477
+   }
+  },
+  {
+   "label": "Sep 2026",
+   "spend": 3084.8,
+   "income": 3200,
+   "n_spend_tx": 65,
+   "byCategory": {
+    "Food": 812.8,
+    "Transport": 215.3,
+    "Bills": 924.4,
+    "Shopping": 667.4,
+    "Entertainment": 101.9,
+    "Others": 363
+   }
+  },
+  {
+   "label": "Oct 2026",
+   "spend": 2751.1,
+   "income": 3400,
+   "n_spend_tx": 64,
+   "byCategory": {
+    "Food": 766.5,
+    "Transport": 217.8,
+    "Bills": 927.2,
+    "Shopping": 381.7,
+    "Entertainment": 86.9,
+    "Others": 371
+   }
+  },
+  {
+   "label": "Nov 2026",
+   "spend": 2669.3,
+   "income": 3200,
+   "n_spend_tx": 55,
+   "byCategory": {
+    "Food": 691.6,
+    "Transport": 237.5,
+    "Bills": 918.8,
+    "Shopping": 420.5,
+    "Entertainment": 80.9,
+    "Others": 320
+   }
+  }
+ ],
+ "current": {
+  "label": "Dec 2026",
+  "spend": 2012.3,
+  "income": 0,
+  "n_spend_tx": 51
+ },
+ "rows": [
+  {
+   "month": "May 2026",
+   "spending": 2741.2,
+   "income": 3500,
+   "transactions": 62,
+   "balance": null
+  },
+  {
+   "month": "Jun 2026",
+   "spending": 2542.7,
+   "income": 3570,
+   "transactions": 48,
+   "balance": null
+  },
+  {
+   "month": "Jul 2026",
+   "spending": 2457.5,
+   "income": 3200,
+   "transactions": 53,
+   "balance": null
+  },
+  {
+   "month": "Aug 2026",
+   "spending": 2940.5,
+   "income": 3200,
+   "transactions": 60,
+   "balance": null
+  },
+  {
+   "month": "Sep 2026",
+   "spending": 3084.8,
+   "income": 3200,
+   "transactions": 65,
+   "balance": null
+  },
+  {
+   "month": "Oct 2026",
+   "spending": 2751.1,
+   "income": 3400,
+   "transactions": 64,
+   "balance": null
+  },
+  {
+   "month": "Nov 2026",
+   "spending": 2669.3,
+   "income": 3200,
+   "transactions": 55,
+   "balance": null
+  }
+ ],
+ "insights": {
+  "month": "2026-11",
+  "request": {
+   "rows": [
+    {
+     "category": "Food",
+     "latest": 691.6,
+     "previous": 766.5
+    },
+    {
+     "category": "Transport",
+     "latest": 237.5,
+     "previous": 217.8
+    },
+    {
+     "category": "Bills",
+     "latest": 918.8,
+     "previous": 927.2
+    },
+    {
+     "category": "Shopping",
+     "latest": 420.5,
+     "previous": 381.7
+    },
+    {
+     "category": "Entertainment",
+     "latest": 80.9,
+     "previous": 86.9
+    },
+    {
+     "category": "Others",
+     "latest": 320,
+     "previous": 371
+    }
+   ],
+   "income": 3200,
+   "latest": "Nov 2026",
+   "previous": "Oct 2026"
+  }
+ },
+ "health_budgets": {
+  "Food": 1000,
+  "Transport": 350,
+  "Bills": 900,
+  "Shopping": 400,
+  "Entertainment": 250,
+  "Others": 200.5
+ },
+ "health_budget": {
+  "amount": 3100.5,
+  "source": "categories",
+  "count": 6
+ },
+ "goal": {
+  "forecast_month": "2026-12",
+  "cases": [
+   {
+    "args": [
+     3000,
+     2500,
+     2300,
+     2800,
+     2000,
+     300,
+     6
+    ],
+    "result": {
+     "monthly": {
+      "expected": 500,
+      "pessimistic": 200,
+      "optimistic": 700
+     },
+     "projected": {
+      "expected": 3300,
+      "pessimistic": 1500,
+      "optimistic": 4500
+     },
+     "reaches": {
+      "expected": true,
+      "pessimistic": false,
+      "optimistic": true
+     },
+     "status": "On track",
+     "required": 283.3333333333333,
+     "remaining": 1700,
+     "months_left": 6,
+     "cannot_reach": false,
+     "months_needed": 4,
+     "gap": 0,
+     "path": {
+      "expected": [
+       300,
+       800,
+       1300,
+       1800,
+       2300,
+       2800,
+       3300
+      ],
+      "pessimistic": [
+       300,
+       500,
+       700,
+       900,
+       1100,
+       1300,
+       1500
+      ],
+      "optimistic": [
+       300,
+       1000,
+       1700,
+       2400,
+       3100,
+       3800,
+       4500
+      ]
+     }
+    }
+   },
+   {
+    "args": [
+     3000,
+     2800,
+     2600,
+     3100,
+     2000,
+     300,
+     6
+    ],
+    "result": {
+     "monthly": {
+      "expected": 200,
+      "pessimistic": -100,
+      "optimistic": 400
+     },
+     "projected": {
+      "expected": 1500,
+      "pessimistic": 300,
+      "optimistic": 2700
+     },
+     "reaches": {
+      "expected": false,
+      "pessimistic": false,
+      "optimistic": true
+     },
+     "status": "At risk",
+     "required": 283.3333333333333,
+     "remaining": 1700,
+     "months_left": 6,
+     "cannot_reach": false,
+     "months_needed": 9,
+     "gap": 83.33333333333331,
+     "path": {
+      "expected": [
+       300,
+       500,
+       700,
+       900,
+       1100,
+       1300,
+       1500
+      ],
+      "pessimistic": [
+       300,
+       300,
+       300,
+       300,
+       300,
+       300,
+       300
+      ],
+      "optimistic": [
+       300,
+       700,
+       1100,
+       1500,
+       1900,
+       2300,
+       2700
+      ]
+     }
+    }
+   },
+   {
+    "args": [
+     3000,
+     2900,
+     2850,
+     3100,
+     2000,
+     300,
+     6
+    ],
+    "result": {
+     "monthly": {
+      "expected": 100,
+      "pessimistic": -100,
+      "optimistic": 150
+     },
+     "projected": {
+      "expected": 900,
+      "pessimistic": 300,
+      "optimistic": 1200
+     },
+     "reaches": {
+      "expected": false,
+      "pessimistic": false,
+      "optimistic": false
+     },
+     "status": "Off track",
+     "required": 283.3333333333333,
+     "remaining": 1700,
+     "months_left": 6,
+     "cannot_reach": false,
+     "months_needed": 17,
+     "gap": 183.33333333333331,
+     "path": {
+      "expected": [
+       300,
+       400,
+       500,
+       600,
+       700,
+       800,
+       900
+      ],
+      "pessimistic": [
+       300,
+       300,
+       300,
+       300,
+       300,
+       300,
+       300
+      ],
+      "optimistic": [
+       300,
+       450,
+       600,
+       750,
+       900,
+       1050,
+       1200
+      ]
+     }
+    }
+   },
+   {
+    "args": [
+     2500,
+     3072,
+     2668,
+     3514,
+     2000,
+     300,
+     6
+    ],
+    "result": {
+     "monthly": {
+      "expected": -572,
+      "pessimistic": -1014,
+      "optimistic": -168
+     },
+     "projected": {
+      "expected": 300,
+      "pessimistic": 300,
+      "optimistic": 300
+     },
+     "reaches": {
+      "expected": false,
+      "pessimistic": false,
+      "optimistic": false
+     },
+     "status": "Off track",
+     "required": 283.3333333333333,
+     "remaining": 1700,
+     "months_left": 6,
+     "cannot_reach": true,
+     "months_needed": null,
+     "gap": 855.3333333333333,
+     "path": {
+      "expected": [
+       300,
+       300,
+       300,
+       300,
+       300,
+       300,
+       300
+      ],
+      "pessimistic": [
+       300,
+       300,
+       300,
+       300,
+       300,
+       300,
+       300
+      ],
+      "optimistic": [
+       300,
+       300,
+       300,
+       300,
+       300,
+       300,
+       300
+      ]
+     }
+    }
+   },
+   {
+    "args": [
+     3000,
+     2500,
+     2300,
+     2800,
+     2000,
+     2000,
+     6
+    ],
+    "result": {
+     "monthly": {
+      "expected": 500,
+      "pessimistic": 200,
+      "optimistic": 700
+     },
+     "projected": {
+      "expected": 5000,
+      "pessimistic": 3200,
+      "optimistic": 6200
+     },
+     "reaches": {
+      "expected": true,
+      "pessimistic": true,
+      "optimistic": true
+     },
+     "status": "On track",
+     "required": 0,
+     "remaining": 0,
+     "months_left": 6,
+     "cannot_reach": false,
+     "months_needed": 0,
+     "gap": 0,
+     "path": {
+      "expected": [
+       2000,
+       2500,
+       3000,
+       3500,
+       4000,
+       4500,
+       5000
+      ],
+      "pessimistic": [
+       2000,
+       2200,
+       2400,
+       2600,
+       2800,
+       3000,
+       3200
+      ],
+      "optimistic": [
+       2000,
+       2700,
+       3400,
+       4100,
+       4800,
+       5500,
+       6200
+      ]
+     }
+    }
+   }
+  ],
+  "inputs": [
+   {
+    "input": {
+     "name": "New laptop",
+     "target": "2000",
+     "saved": "300",
+     "month": "2027-06"
+    },
+    "result": {
+     "value": {
+      "name": "New laptop",
+      "target": 2000,
+      "saved": 300,
+      "month": "2027-06"
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "New laptop",
+     "target": "2,000.50",
+     "saved": "",
+     "month": "2029-12"
+    },
+    "result": {
+     "value": {
+      "name": "New laptop",
+      "target": 2000.5,
+      "saved": 0,
+      "month": "2029-12"
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "   ",
+     "target": "2000",
+     "saved": "300",
+     "month": "2027-06"
+    },
+    "result": {
+     "errors": {
+      "name": "Enter a name for your goal."
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+     "target": "2000",
+     "saved": "300",
+     "month": "2027-06"
+    },
+    "result": {
+     "errors": {
+      "name": "Keep the goal name to 40 characters or fewer (it has 41)."
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "Trip",
+     "target": "0",
+     "saved": "",
+     "month": "2027-06"
+    },
+    "result": {
+     "errors": {
+      "target": "The amount must be more than RM 0."
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "Trip",
+     "target": "-5",
+     "saved": "",
+     "month": "2027-06"
+    },
+    "result": {
+     "errors": {
+      "target": "The amount must be more than RM 0."
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "Trip",
+     "target": "",
+     "saved": "",
+     "month": "2027-06"
+    },
+    "result": {
+     "errors": {
+      "target": "Enter a target amount."
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "Trip",
+     "target": "12.345",
+     "saved": "abc",
+     "month": "2027-06"
+    },
+    "result": {
+     "errors": {
+      "target": "Use at most 2 decimal places (sen), for example 12.50.",
+      "saved": "Enter the amount as a number, for example 12.50."
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "Trip",
+     "target": "2000",
+     "saved": "2500",
+     "month": "2027-06"
+    },
+    "result": {
+     "errors": {
+      "saved": "The amount already saved cannot be more than the target."
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "Trip",
+     "target": "2000",
+     "saved": "-1",
+     "month": "2027-06"
+    },
+    "result": {
+     "errors": {
+      "saved": "The amount cannot be negative."
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "Trip",
+     "target": "2000",
+     "saved": "2000",
+     "month": "2027-06"
+    },
+    "result": {
+     "value": {
+      "name": "Trip",
+      "target": 2000,
+      "saved": 2000,
+      "month": "2027-06"
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "Trip",
+     "target": "2000",
+     "saved": "",
+     "month": "2026-12"
+    },
+    "result": {
+     "errors": {
+      "month": "The target month must be after the forecast month (December 2026)."
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "Trip",
+     "target": "2000",
+     "saved": "",
+     "month": "2026-05"
+    },
+    "result": {
+     "errors": {
+      "month": "The target month must be after the forecast month (December 2026)."
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "Trip",
+     "target": "2000",
+     "saved": "",
+     "month": "2030-01"
+    },
+    "result": {
+     "errors": {
+      "month": "The target month can be at most 36 months after the forecast month (December 2029 at the latest)."
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "Trip",
+     "target": "2000",
+     "saved": "",
+     "month": ""
+    },
+    "result": {
+     "errors": {
+      "month": "Choose a target month."
+     }
+    }
+   },
+   {
+    "input": {
+     "name": "Trip",
+     "target": "2000",
+     "saved": "",
+     "month": "2027-13"
+    },
+    "result": {
+     "errors": {
+      "month": "Choose a target month in the form YYYY-MM."
+     }
+    }
+   }
+  ]
+ },
+ "mixed": {
+  "history": {
+   "2025-12": {
+    "spending": 2600,
+    "income": 3200
+   },
+   "2026-01": {
+    "spending": 2450,
+    "income": 3200
+   },
+   "2026-02": {
+    "spending": 2380,
+    "income": 3200
+   },
+   "2026-03": {
+    "spending": 2710,
+    "income": 3300
+   },
+   "2026-04": {
+    "spending": 2520,
+    "income": 3200
+   },
+   "2026-06": {
+    "spending": 2500,
+    "income": 3570
+   },
+   "2026-08": {
+    "spending": 3000,
+    "income": 3200,
+    "useHistory": true
+   }
+  },
+  "sources": [
+   "history",
+   "history",
+   "history",
+   "history",
+   "history",
+   "transactions",
+   "transactions",
+   "transactions",
+   "history",
+   "transactions",
+   "transactions",
+   "transactions"
+  ],
+  "rows": [
+   {
+    "month": "Dec 2025",
+    "spending": 2600,
+    "income": 3200,
+    "transactions": null,
+    "balance": null
+   },
+   {
+    "month": "Jan 2026",
+    "spending": 2450,
+    "income": 3200,
+    "transactions": null,
+    "balance": null
+   },
+   {
+    "month": "Feb 2026",
+    "spending": 2380,
+    "income": 3200,
+    "transactions": null,
+    "balance": null
+   },
+   {
+    "month": "Mar 2026",
+    "spending": 2710,
+    "income": 3300,
+    "transactions": null,
+    "balance": null
+   },
+   {
+    "month": "Apr 2026",
+    "spending": 2520,
+    "income": 3200,
+    "transactions": null,
+    "balance": null
+   },
+   {
+    "month": "May 2026",
+    "spending": 2741.2,
+    "income": 3500,
+    "transactions": 62,
+    "balance": null
+   },
+   {
+    "month": "Jun 2026",
+    "spending": 2542.7,
+    "income": 3570,
+    "transactions": 48,
+    "balance": null
+   },
+   {
+    "month": "Jul 2026",
+    "spending": 2457.5,
+    "income": 3200,
+    "transactions": 53,
+    "balance": null
+   },
+   {
+    "month": "Aug 2026",
+    "spending": 3000,
+    "income": 3200,
+    "transactions": null,
+    "balance": null
+   },
+   {
+    "month": "Sep 2026",
+    "spending": 3084.8,
+    "income": 3200,
+    "transactions": 65,
+    "balance": null
+   },
+   {
+    "month": "Oct 2026",
+    "spending": 2751.1,
+    "income": 3400,
+    "transactions": 64,
+    "balance": null
+   },
+   {
+    "month": "Nov 2026",
+    "spending": 2669.3,
+    "income": 3200,
+    "transactions": 55,
+    "balance": null
+   }
+  ]
+ },
+ "cold": {
+  "history": {
+   "2026-05": {
+    "spending": 2741.2,
+    "income": 3500
+   },
+   "2026-06": {
+    "spending": 2542.7,
+    "income": 3570
+   },
+   "2026-07": {
+    "spending": 2457.5,
+    "income": 3200
+   },
+   "2026-08": {
+    "spending": 2940.5,
+    "income": 3200
+   },
+   "2026-09": {
+    "spending": 3084.8,
+    "income": 3200
+   },
+   "2026-10": {
+    "spending": 2751.1,
+    "income": 3400
+   },
+   "2026-11": {
+    "spending": 2669.3,
+    "income": 3200
+   }
+  },
+  "rows": [
+   {
+    "month": "May 2026",
+    "spending": 2741.2,
+    "income": 3500,
+    "transactions": null,
+    "balance": null
+   },
+   {
+    "month": "Jun 2026",
+    "spending": 2542.7,
+    "income": 3570,
+    "transactions": null,
+    "balance": null
+   },
+   {
+    "month": "Jul 2026",
+    "spending": 2457.5,
+    "income": 3200,
+    "transactions": null,
+    "balance": null
+   },
+   {
+    "month": "Aug 2026",
+    "spending": 2940.5,
+    "income": 3200,
+    "transactions": null,
+    "balance": null
+   },
+   {
+    "month": "Sep 2026",
+    "spending": 3084.8,
+    "income": 3200,
+    "transactions": null,
+    "balance": null
+   },
+   {
+    "month": "Oct 2026",
+    "spending": 2751.1,
+    "income": 3400,
+    "transactions": null,
+    "balance": null
+   },
+   {
+    "month": "Nov 2026",
+    "spending": 2669.3,
+    "income": 3200,
+    "transactions": null,
+    "balance": null
+   }
+  ]
+ }
+}

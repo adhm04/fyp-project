@@ -1,0 +1,36 @@
+=== Descriptive statistics (per account per month) ===
+          spend    income  n_spend_tx
+count  180804.0  180804.0    180804.0
+mean    16755.0   17676.0         4.0
+std     19800.0   20058.0         2.0
+min         0.0       0.0         0.0
+25%      3915.0    5202.0         2.0
+50%     10920.0   12110.0         3.0
+75%     21844.0   22410.0         5.0
+max    292181.0  326656.0        16.0
+
+Months with zero spending: 5.1%
+Months per account: min 12, max 71
+Saved fig1_spending_trend.png: average spending over time
+Saved fig2_spending_distribution.png: right-skewed distribution
+Saved fig3_category_spending.png: category breakdown
+
+=== Share of spending by category (%) ===
+category
+Cash Withdrawal              76.4
+Household                    16.5
+Transfer to Other Account     3.9
+Loan Payment                  1.8
+Insurance                     0.8
+Card Withdrawal               0.6
+Bank Fees                     0.1
+Penalty Interest              0.0
+Saved fig4_seasonality.png: month-of-year pattern
+Saved fig5_lag_relationship.png: lag-1 relationship
+Saved fig6_income_vs_spending.png: income relationship
+
+=== Correlations ===
+Spending this month vs next month: r = 0.543
+Income vs spending (same month)  : r = 0.805
+Spending vs spending 2 months earlier: r = 0.497
+Spending vs spending 3 months earlier: r = 0.484

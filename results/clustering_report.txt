@@ -1,0 +1,33 @@
+=== Spender types: K-means clustering of accounts ===
+Profiles from months before 1998-01, accounts with >= 6 months: 4,050 accounts
+Profile columns: avg_spend, spend_cv, spend_to_income, cash_share, bills_share, avg_tx (log scale: avg_spend, avg_tx; all standardised)
+
+Choosing k (higher silhouette = better separated; lower Davies-Bouldin = better):
+ k   inertia  silhouette  davies_bouldin
+ 2 17168.006       0.314           1.384
+ 3 12109.248       0.332           1.082
+ 4 10168.345       0.278           1.148
+ 5  9088.244       0.255           1.265
+ 6  8221.998       0.238           1.263
+ 7  7453.860       0.254           1.228
+ 8  6864.840       0.261           1.167
+
+Chosen k = 3 (best silhouette among k >= 3)
+
+Cluster profiles (medians of the profile columns, then 1998 results):
+cluster                                                   1                                     2                          3
+name                 C1: Low spenders, volatile, cash-heavy  C2: Low spenders, steady, bill-heavy  C3: High spenders, steady
+accounts                                                350                                  1579                       2121
+avg_spend                                          3378.105                              5212.394                  22070.155
+spend_cv                                               1.39                                 0.638                       0.54
+spend_to_income                                       0.597                                 0.874                      0.948
+cash_share                                            0.998                                 0.484                       0.83
+bills_share                                             0.0                                 0.454                      0.117
+avg_tx                                                  1.5                                 3.071                      3.615
+share_of_accounts                                     0.086                                  0.39                      0.524
+test_months_1998                                       4004                                 18947                      25439
+avg_spend_1998                                       8012.0                                7934.0                    25972.0
+rf_mae_1998                                          4979.0                                2699.0                    10211.0
+rf_mae_pct_of_spend                                   0.621                                  0.34                      0.393
+overspend_rate_1998                                   0.351                                 0.342                      0.359
+classifier_f1_1998                                    0.647                                 0.667                      0.691

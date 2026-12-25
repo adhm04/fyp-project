@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "Fynex",
+  "short_name": "Fynex",
+  "description": "Track your spending. See next month before it happens. An expense tracker with a machine learning spending prediction; your transactions stay on this device.",
+  "lang": "en-MY",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0F1B2D",
+  "background_color": "#F5F7FA",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    { "src": "/static/img/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/static/img/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/static/img/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/static/img/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Add expense", "short_name": "Add", "url": "/?add=1",
+      "icons": [{ "src": "/static/img/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Insights", "short_name": "Insights", "url": "/insights",
+      "icons": [{ "src": "/static/img/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

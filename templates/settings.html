@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="grid g-2">
+  <section class="card" aria-labelledby="balTitle">
+    <h2 class="card-title" id="balTitle"><span class="ms" aria-hidden="true">account_balance</span>Current account balance <em class="opt">(optional)</em></h2>
+    <p class="card-sub">How much is in your bank account today. It makes the forecast from your transactions a little more personal.</p>
+    <form id="balForm" novalidate>
+      <div class="field">
+        <label for="balance">Balance today</label>
+        <div class="money"><span class="cur" aria-hidden="true">RM</span>
+          <input id="balance" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 1500" aria-describedby="balance-err balance-help"></div>
+        <div class="field-error" id="balance-err"></div>
+      </div>
+      <div class="btn-row" style="margin-top:12px">
+        <button class="btn btn-primary" type="submit">Save balance</button>
+        <button class="btn btn-ghost" type="button" id="balClear">Clear</button>
+      </div>
+    </form>
+    <div id="balInfo" style="margin-top:14px"></div>
+    <p class="note" id="balance-help" style="margin-top:12px"><span class="ms" aria-hidden="true">info</span><span>The model uses your balance at the
+      <strong>end of last month</strong>. Fynex works it out as: balance today − money in this month so far + money out this month so far
+      (RM 0 if that comes out below 0). If you leave this empty, the forecast uses the bank data's typical balance and says so.</span></p>
+  </section>
+
+  <section class="card" aria-labelledby="dataTitle">
+    <h2 class="card-title" id="dataTitle"><span class="ms" aria-hidden="true">lock</span>Your data on this device</h2>
+    <div id="dataSummary"><div class="loading"><span class="spinner" aria-hidden="true"></span>Checking...</div></div>
+    <ul class="insights" style="margin-top:14px">
+      <li>Your transactions, starting history, budgets, balance and savings goal are stored <strong>only in this browser on this device</strong> (IndexedDB). There is no
+        login and no server database.</li>
+      <li>They stay when you close the tab or the browser, until you delete them here or clear this site's data in your browser.</li>
+      <li>Single transactions are <strong>never sent</strong> to the server. To make a forecast, the browser sends only monthly totals,
+        and the server does not save them. Your savings goal is never sent: it is worked out in the browser.</li>
+      <li>Another browser or device does not see this data. Use <em>Export my data</em> to move it.</li>
+    </ul>
+  </section>
+</div>
+
+<div id="histBox"></div>
+<div id="srcBox"></div>
+
+<section class="card" aria-labelledby="backupTitle">
+  <h2 class="card-title" id="backupTitle"><span class="ms" aria-hidden="true">save</span>Back up, restore or delete</h2>
+  <div class="settings-actions">
+    <div class="settings-action">
+      <div><h3>Export my data</h3><p class="muted">Download everything as one JSON file (transactions, starting history, budgets, balance, savings goal). Keep it somewhere safe:
+        it contains your own numbers and notes.</p></div>
+      <button class="btn" type="button" id="exportBtn"><span class="ms" aria-hidden="true">download</span>Export my data</button>
+    </div>
+    <div class="settings-action">
+      <div><h3>Import backup</h3><p class="muted">Restore a file made with <em>Export my data</em>. It replaces the data on this device, after you confirm.</p>
+        <div id="importOut" aria-live="polite"></div></div>
+      <div>
+        <input type="file" id="importFile" accept=".json,application/json" class="sr-only">
+        <label class="btn" for="importFile" id="importLabel" tabindex="0" role="button"><span class="ms" aria-hidden="true">upload</span>Import backup</label>
+      </div>
+    </div>
+    <div class="settings-action danger">
+      <div><h3>Delete all my data</h3><p class="muted">Removes every transaction, your starting history, budgets, savings goal and settings from this device, and the Quick forecast
+        numbers in this tab. This cannot be undone. Export first if you want a copy.</p></div>
+      <button class="btn btn-danger" type="button" id="deleteBtn"><span class="ms" aria-hidden="true">delete_forever</span>Delete all my data</button>
+    </div>
+  </div>
+</section>
+
+<section class="card" aria-labelledby="appTitle" id="appCard">
+  <h2 class="card-title" id="appTitle"><span class="ms" aria-hidden="true">install_mobile</span>Use Fynex as an app</h2>
+  <p class="card-sub">Install Fynex on your phone or computer to open it from the home screen, full screen, like an app. The pages also open
+    without a connection; the forecast needs the Fynex server.</p>
+  <div id="appStatus" aria-live="polite"><div class="loading"><span class="spinner" aria-hidden="true"></span>Checking...</div></div>
+  <div class="app-steps">
+    <div><h3><span class="ms" aria-hidden="true">android</span>Android (Chrome)</h3>
+      <p class="muted">Tap <strong>Install Fynex</strong> above, or open the <strong>⋮</strong> menu and choose <strong>Install app</strong>
+        (or <strong>Add to Home screen</strong>).</p></div>
+    <div><h3><span class="ms" aria-hidden="true">phone_iphone</span>iPhone (Safari)</h3>
+      <p class="muted">Tap <strong>Share</strong> <span class="ms sm" aria-hidden="true">ios_share</span>, then <strong>Add to Home Screen</strong>, then
+        <strong>Add</strong>.</p></div>
+    <div><h3><span class="ms" aria-hidden="true">computer</span>Computer (Chrome or Edge)</h3>
+      <p class="muted">Click <strong>Install Fynex</strong> at the top of the page, or the install icon at the right of the address bar.</p></div>
+  </div>
+  <p class="note" style="margin-top:12px"><span class="ms" aria-hidden="true">lock</span><span>The offline copy holds only the app's pages, styles and
+    scripts, never your numbers. Your data stays in this browser (IndexedDB) as before. On Android and computers the installed app uses the same data as the browser.
+    On iPhone the home-screen app keeps its own data, separate from Safari: to move it, use <em>Export my data</em> in Safari and
+    <em>Import backup</em> in the app.</span></p>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/settings.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block content %}
+<div id="txTop" class="grid" aria-live="polite"></div>
+
+<div class="grid g-tx">
+  <!-- ============================== Add / edit -->
+  <section class="card tx-form-card" aria-labelledby="formTitle">
+    <h2 class="card-title" id="formTitle"><span class="ms" aria-hidden="true" id="formIcon">add_circle</span><span id="formTitleText">Add expense or income</span></h2>
+    <form id="txForm" class="tx-form" novalidate>
+      <div class="field">
+        <span class="field-label" id="typeLabel">Type</span>
+        <div class="seg seg-wide" id="txType" aria-labelledby="typeLabel">
+          <button class="on" data-v="expense"><span class="ms" aria-hidden="true">arrow_upward</span>Expense</button>
+          <button data-v="income"><span class="ms" aria-hidden="true">arrow_downward</span>Income</button>
+        </div>
+      </div>
+      <div class="field">
+        <label for="txAmount">Amount</label>
+        <div class="money"><span class="cur" aria-hidden="true">RM</span>
+          <input id="txAmount" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 12.50" aria-describedby="txAmount-err"></div>
+        <div class="field-error" id="txAmount-err"></div>
+      </div>
+      <div class="field">
+        <label for="txCategory">Category</label>
+        <div class="cell select"><select id="txCategory" aria-describedby="txCategory-err"></select></div>
+        <div class="field-error" id="txCategory-err"></div>
+      </div>
+      <div class="field">
+        <label for="txDate">Date</label>
+        <div class="cell text"><input id="txDate" type="date" aria-describedby="txDate-err"></div>
+        <div class="field-error" id="txDate-err"></div>
+      </div>
+      <div class="field">
+        <label for="txNote">Note <em>(optional)</em></label>
+        <div class="cell text"><input id="txNote" type="text" autocomplete="off" placeholder="e.g. Nasi lemak" aria-describedby="txNote-err txNote-count"></div>
+        <div class="field-foot"><div class="field-error" id="txNote-err"></div><span class="small muted" id="txNote-count">0 / 60 characters</span></div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" type="submit" id="txSubmit"><span class="ms" aria-hidden="true">add</span>Add transaction</button>
+        <button class="btn btn-ghost hidden" type="button" id="txCancel">Cancel</button>
+      </div>
+    </form>
+    <div class="tx-status" id="txStatus"></div>
+  </section>
+
+  <!-- ============================== List -->
+  <section class="card" aria-labelledby="listTitle">
+    <div class="card-title" id="listTitle"><span class="ms" aria-hidden="true">receipt_long</span>Your transactions
+      <span class="title-actions" id="demoActions"></span></div>
+    <div class="tx-filters" role="search" aria-label="Find transactions">
+      <div class="field grow"><label for="fSearch">Search</label>
+        <div class="cell text"><input id="fSearch" type="search" placeholder="Note, category or amount" autocomplete="off"></div></div>
+      <div class="field"><label for="fType">Type</label><div class="cell select"><select id="fType">
+        <option value="all">All</option><option value="expense">Expenses</option><option value="income">Income</option></select></div></div>
+      <div class="field"><label for="fCat">Category</label><div class="cell select"><select id="fCat"></select></div></div>
+      <div class="field"><label for="fMonth">Month</label><div class="cell select"><select id="fMonth"></select></div></div>
+    </div>
+    <p class="small muted" id="txCount" aria-live="polite" style="margin:12px 0 0"></p>
+    <div id="txList"><div class="loading"><span class="spinner" aria-hidden="true"></span>Loading your transactions...</div></div>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/transactions.js') }}"></script>
+{% endblock %}

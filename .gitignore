@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Too big for GitHub (139 MB, the limit is 100 MB) and not used by the app: rebuild with python 06_tuning.py
+models/tuned_model.joblib
+
+# Raw Berka transaction table (66 MB): download the Berka / PKDD'99 dataset and put trans.csv in data/raw/
+data/raw/trans.csv
+
+# Working copies from the redesigns (not part of the project)
+backup_*/
+screenshots/
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

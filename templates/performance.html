@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+{% macro metrics_table(rows) %}
+<div class="table-wrap"><table class="data">
+  <caption class="sr-only">Error metrics per model; lower MAE and RMSE and higher R² are better</caption>
+  <thead><tr><th scope="col">Model</th><th scope="col" class="num">MAE</th><th scope="col" class="num">RMSE</th><th scope="col" class="num">R²</th>
+    {% if rows[0].time is not none or rows|selectattr("time")|list %}<th scope="col" class="num">Train time (s)</th>{% endif %}</tr></thead>
+  <tbody>
+  {% for r in rows %}
+    <tr class="{% if r.group == 'Selected model' %}highlight{% endif %}">
+      <td>{{ r.model }}{% if r.group == 'Selected model' %} <span class="tag"><span class="ms sm" aria-hidden="true">star</span>selected</span>{% endif %}</td>
+      <td class="num">{{ "{:,.0f}".format(r.mae) }}</td><td class="num">{{ "{:,.0f}".format(r.rmse) }}</td>
+      <td class="num">{{ "%.3f"|format(r.r2) }}</td>
+      {% if rows[0].time is not none or rows|selectattr("time")|list %}<td class="num">{{ "-" if r.time is none else "%.1f"|format(r.time) }}</td>{% endif %}
+    </tr>
+  {% endfor %}
+  </tbody></table></div>
+{% endmacro %}
+
+{% block content %}
+<div class="grid g-3">
+  <div class="card"><div class="kpi-label"><span class="kpi-icon"><span class="ms" aria-hidden="true">model_training</span></span>Selected model: {{ model_name }}</div>
+    <div class="kpi-value">MAE {{ "{:,.0f}".format(chosen.mae) }} CZK</div><span class="delta-note" style="margin:0">average error on all of 1998</span></div>
+  <div class="card"><div class="kpi-label"><span class="kpi-icon green"><span class="ms" aria-hidden="true">query_stats</span></span>R² on 1998 test set</div>
+    <div class="kpi-value">{{ "%.3f"|format(chosen.r2) }}</div><span class="delta-note" style="margin:0">share of variation explained</span></div>
+  <div class="card"><div class="kpi-label"><span class="kpi-icon amber"><span class="ms" aria-hidden="true">trending_down</span></span>Better than best baseline</div>
+    <div class="kpi-value">{{ "%.1f"|format(gain * 100) }}%</div><span class="delta-note" style="margin:0">vs "{{ best_base }}"</span></div>
+</div>
+
+<section class="card">
+  <div class="card-title"><span class="ms" aria-hidden="true">science</span>How the models were tested</div>
+  <ul class="insights">
+    <li><strong>Task:</strong> predict an account's <strong>total spending next month</strong> (month <em>t+1</em>) from 12 features describing its
+      past months (spending lags, 3- and 6-month averages, income, transactions, balance, history length, calendar month).</li>
+    <li><strong>Time-based split (no data leakage):</strong> features only use information up to month <em>t</em>. The model is trained on
+      target months <strong>{{ split.train.from }} to {{ split.train.to }}</strong> ({{ "{:,}".format(split.train.rows) }} rows) and tested on
+      <strong>all of 1998</strong>, {{ split.test.from }} to {{ split.test.to }} ({{ "{:,}".format(split.test.rows) }} rows from
+      {{ "{:,}".format(split.test.accounts) }} accounts). The model never sees the future during training, just like real use.</li>
+    <li><strong>Baselines:</strong> two simple rules that every model must beat: <em>"next month = this month"</em> and
+      <em>"next month = average of the last 3 months"</em>.</li>
+    <li><strong>Metrics:</strong> MAE (average error in CZK, main metric), RMSE (punishes big errors more), R² (share of variation
+      explained, 1 = perfect).</li>
+  </ul>
+</section>
+
+<section class="card">
+  <div class="card-title"><span class="ms" aria-hidden="true">leaderboard</span>Model comparison (full 1998 test set)</div>
+  <div class="grid g-11">
+    {{ metrics_table(comparison) }}
+    <div><div class="chart-box"><canvas id="maeChart"></canvas></div><div class="range-legend" id="maeLegend" style="margin-top:10px"></div></div>
+  </div>
+  {% if gb and model_name == "Random Forest" %}
+  <div class="note" style="margin-top:12px"><span class="ms" aria-hidden="true">info</span>Random Forest was selected for the lowest MAE. Gradient Boosting has a
+    similar R² ({{ "%.3f"|format(gb.r2) }}) but took {{ "%.0f"|format(gb.time) }}s to train vs {{ "%.0f"|format(chosen.time) }}s, and the
+    Random Forest's trees also give the likely range.</div>
+  {% endif %}
+</section>
+
+<section class="card">
+  <div class="card-title"><span class="ms" aria-hidden="true">timeline</span>Time-series models: ARIMA and Prophet</div>
+  <p>ARIMA and Prophet fit one model <strong>per account</strong>, which is slow, so they were compared on a <strong>random sample of 100
+    accounts</strong> (same 1998 test months, one-month-ahead forecasts). The ML models are scored on exactly the same predictions.</p>
+  <div class="grid g-11">
+    {{ metrics_table(ts_comparison) }}
+    <div><div class="chart-box"><canvas id="tsChart"></canvas></div><div class="range-legend" id="tsLegend" style="margin-top:10px"></div></div>
+  </div>
+</section>
+
+{% if figures %}
+<section class="card" id="figs">
+  <div class="card-title"><span class="ms" aria-hidden="true">image</span>Figures</div>
+  <div class="tabs">
+    <button class="on" data-tab="eda">Data exploration (fig 1–6)</button>
+    <button data-tab="models">Models (fig 7–10)</button>
+  </div>
+  {% for key, items in [("eda", figures[:6]), ("models", figures[6:])] %}
+  <div class="tab-panel {% if key == 'eda' %}on{% endif %}" data-tab="{{ key }}">
+    <div class="figures">
+      {% for file, caption in items %}
+      <figure><img src="/figures/{{ file }}" alt="{{ caption }}" loading="lazy"><figcaption>{{ caption }}</figcaption></figure>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
+{% if eda_summary %}
+<details class="box"><summary>EDA summary (figures/eda_summary.txt)</summary><pre>{{ eda_summary }}</pre></details>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+<script>
+(() => {
+  // selected model = deep blue and starred; other groups in muted tones, each named in the legend below the chart
+  const COLORS = { "Selected model": "#3461E6", "Other ML models": "#94A3B8", "Baseline": "#475569", "Time-series models": "#5B4BB7" };
+  function maeChart(id, rows) {
+    rows = [...rows].sort((a, b) => a.mae - b.mae);
+    const groups = [...new Set(rows.map((r) => r.group))];
+    const legend = () => { document.getElementById(id.replace("Chart", "Legend")).innerHTML = groups.map((g) =>
+      `<span><i style="background:${FA.themed(COLORS[g])}"></i>${g}${g === "Selected model" ? " ★" : ""}</span>`).join(""); };
+    legend();
+    document.addEventListener("fa:themechange", legend);   // legend swatches follow the chart colours
+    FA.draw(id, {
+      type: "bar",
+      data: { labels: rows.map((r) => (r.group === "Selected model" ? "★ " : "") + r.model), datasets: [{ label: "MAE", data: rows.map((r) => r.mae),
+        backgroundColor: rows.map((r) => COLORS[r.group]), borderRadius: 4, maxBarThickness: 22 }] },
+      options: { indexAxis: "y", layout: { padding: { left: 12 } },
+        plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => ` MAE: ${FA.money(c.raw, "CZK")} (${rows[c.dataIndex].group})` } } },
+        scales: { x: { beginAtZero: true, grid: { color: "#E9EDF4" }, title: { display: true, text: "MAE (CZK, lower is better)", font: { weight: 600 } } },
+          y: { grid: { display: false }, ticks: { color: "#0E1B33" }, afterFit: (axis) => { axis.width = Math.max(axis.width, 150); } } } },
+    }, `Bar chart of MAE per model, lower is better: ${rows.map((r) => `${r.model} ${FA.money(r.mae, "CZK")}`).join(", ")}.`);
+  }
+  maeChart("maeChart", {{ comparison|tojson }});
+  maeChart("tsChart", {{ ts_comparison|tojson }});
+  const figs = document.getElementById("figs");
+  if (figs) FA.bindTabs(figs);
+})();
+</script>
+{% endblock %}

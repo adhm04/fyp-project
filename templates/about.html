@@ -1,0 +1,137 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="grid g-2">
+  <section class="card about-what">
+    <h2 class="card-title"><span class="ms" aria-hidden="true">apps</span>What it does</h2>
+    <p class="about-tagline">Track your spending. See next month before it happens.</p>
+    <p><strong>Fynex</strong>, the <strong>Financial Assistant for Expense Analysis and Spending Prediction</strong>, is first an
+      <strong>expense tracker</strong>: you record what you spend and earn, set budgets and see where your money goes. Its signature
+      feature is the <strong>prediction</strong>: a machine learning model that predicts the month's total spending from your last 6 months.</p>
+    <h3 class="about-sub">Track</h3>
+    <ul class="insights">
+      <li><strong>Home:</strong> this month at a glance (spent, earned, left over and spending against your budgets), your budgets,
+        your latest transactions and the prediction card. An <strong>Add expense</strong> button is always on screen.</li>
+      <li><strong>Transactions:</strong> record what you spend and earn (amount, category, date and a short note). This is the only place
+        spending and income are added (the <strong>Add expense</strong> button is a shortcut that saves to Transactions). Fynex adds them up month by month.</li>
+      <li><strong>Budgets:</strong> a monthly limit per category, how this month is going (On track, Near limit, Over budget) and a simple
+        pace estimate. Budgets can be suggested from the prediction.</li>
+      <li><strong>Insights</strong> (formerly Expense analysis): a view-only page built from your transactions. For this month or an
+        earlier month you choose: total spent, spending by category, your largest category and its share, the share of your income
+        spent, each category compared with the month before, and written insights. Also month-to-month spending and income, the
+        savings rate and the Financial Health Score.</li>
+    </ul>
+    <h3 class="about-sub">Predict (the machine learning feature)</h3>
+    <ul class="insights">
+      <li><strong>Prediction from your monthly totals:</strong> once you have 6 complete months (from transactions, starting history or
+        both), the current month is predicted automatically, and updated when your transactions change. Home shows it; Forecast details
+        (under More) has every tab: Trend, Savings, Why?, What if?, Health and Goal.</li>
+      <li><strong>Starting history:</strong> type in your total spending and income for up to 12 past months, so the prediction works
+        straight away instead of after 6 months of recording transactions.</li>
+      <li><strong>Quick forecast (manual entry):</strong> enter at least 6 months of spending and income (RM) to get next month's predicted spending,
+        a likely range, projected savings, the reasons behind the prediction, a <em>what-if</em> tool and a budget check.</li>
+      <li><strong>Financial Health Score:</strong> one score from 0 to 100 for the month being predicted, with the parts that make it up and tips.</li>
+      <li><strong>Savings goal:</strong> set a goal (name, target, amount already saved and a target month up to 36 months after the
+        forecast month) on the forecast's Goal tab. Fynex projects it from the forecast in three cases (expected, pessimistic and
+        optimistic), says whether you are On track, At risk or Off track, and how much less you would need to spend each month.</li>
+    </ul>
+    <h3 class="about-sub">More</h3>
+    <ul class="insights">
+      <li><strong>Settings:</strong> an optional account balance, your starting history, and your data (including your savings goal): export it
+        as a backup, import it, or delete it.</li>
+      <li><strong>Install as an app:</strong> on Android, iPhone or a computer, Fynex can be added to the home screen and opens full screen.
+        The pages open without a connection, and transactions, budgets and the savings goal work offline. The prediction needs the Fynex
+        server (see Settings, <em>Use Fynex as an app</em>).</li>
+      <li><strong>Sample accounts:</strong> try the model on real bank accounts from the dataset.</li>
+      {% if show_performance %}<li><strong>Model performance:</strong> how the models were trained, tested and compared.</li>{% endif %}
+    </ul>
+  </section>
+  <section class="card">
+    <h2 class="card-title"><span class="ms" aria-hidden="true">database</span>Data</h2>
+    <p>The model was trained on the <strong>Berka dataset</strong> (PKDD'99 Discovery Challenge), real anonymised transactions from a
+      <strong>Czech bank between 1993 and 1998</strong>. Amounts are in Czech koruna (CZK). After preparation it covers
+      <strong>{{ "{:,}".format(n_accounts) }} accounts</strong> and <strong>{{ "{:,}".format(n_rows) }} account-months</strong>
+      ({{ first }} to {{ last }}).</p>
+  </section>
+  <section class="card">
+    <h2 class="card-title"><span class="ms" aria-hidden="true">model_training</span>How the prediction works</h2>
+    <ul class="insights">
+      <li><strong>Model:</strong> {{ model_name }}, chosen from several models for the lowest average error (MAE about
+        <strong>{{ "{:,.0f}".format(mae) }} CZK</strong> on all of 1998, which the model never saw during training).</li>
+      <li><strong>Inputs:</strong> 12 features about your recent months: the last 3 months' spending, 3- and 6-month averages, how much
+        spending changes, income, number of transactions, balance, length of history and the calendar month.</li>
+      <li><strong>Likely range:</strong> the 10th to 90th percentile of the predictions of the individual decision trees.</li>
+      <li><strong>Why this prediction?</strong> SHAP values split each prediction into the contribution of each input.</li>
+      <li><strong>Your RM amounts:</strong> the model learned CZK amounts, so your numbers are rescaled so that your typical (median)
+        spending matches the dataset's typical spending. The result is converted back to RM.</li>
+      <li><strong>Financial Health Score:</strong> a score from 0 to 100 for the month being forecast, added up from the forecast:
+        predicted savings rate (40 points), share of model trees predicting spending above your income (30 points), how steady your
+        monthly spending is (20 points) and, if a budget is set, budget fit (10 points). The budget is your category budgets added up
+        (Budgets page), otherwise the amount in the Budget check; with neither, the first three parts are scaled up to 100.
+        Bands: 80&ndash;100 Healthy, 60&ndash;79 Fair, 40&ndash;59 Needs attention, below 40 At risk. It is worked out again by itself
+        whenever your forecast changes (new transactions, starting history, balance or budgets) and for every Quick forecast.
+        It uses the model's existing outputs; the model itself is not changed.</li>
+      <li><strong>Savings goal:</strong> monthly saving = latest income − predicted spending (expected), − the high end of the likely range
+        (pessimistic) or − the low end (optimistic). Projected = already saved + monthly saving × months left, never below what is already
+        saved; months left = from the forecast month up to the target month. Needed each month = (target − already saved) ÷ months left.
+        On track if the expected projection reaches the target, At risk if only the optimistic one does, Off track otherwise. It is worked
+        out in your browser; the goal is not sent to the server.</li>
+      <li><strong>From your transactions and starting history:</strong> a complete month with recorded transactions uses them: spending =
+        all expenses added up, income = all income added up and number of transactions = the number of expenses. A month without
+        transactions uses your starting history. If a month has both, the transactions are used unless you choose to keep the
+        starting-history total. For a starting-history month the number of transactions is not known, so if it is the latest month the
+        typical number from the bank data is used. Months with neither between your first month and last month count as 0, as in the
+        training data. The current month is not an input because it is not over; it is the month being
+        predicted. The same model and the same 12 features are used as for the Quick forecast.</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2 class="card-title"><span class="ms" aria-hidden="true">report</span>Limitations</h2>
+    <ul class="insights">
+      <li>The data is from <strong>the Czech Republic in the 1990s</strong>, not Malaysia today. Spending habits, prices and payment methods
+        were different.</li>
+      <li>In the dataset, people spent <strong>almost all of their income</strong>. If you usually save a lot, the model may expect your
+        spending to rise towards your income.</li>
+      <li>The prediction only uses <strong>monthly totals</strong>. It does not know about planned one-off costs such as travel, repairs or
+        festivals.</li>
+      <li>Insights only describes the transactions you record. It does not affect the prediction.</li>
+      <li>The <strong>Financial Health Score is a guide</strong>, not a measure of your real financial health. Its points, cut-offs
+        and bands were chosen by the developer, not learned from data or taken from a standard.</li>
+      <li>The share of model trees predicting spending above your income is <strong>not a calibrated probability</strong>. It shows how
+        much the trees agree, not the real chance that you will overspend.</li>
+      <li>The forecast from your transactions is only as complete as what you record. A forgotten transaction, or a first month you
+        only started recording halfway through, makes that month look smaller than it really was. For such a month you can keep
+        a starting-history total instead. Starting-history totals are only as accurate as the numbers you type in.</li>
+      <li>In the bank data, the <strong>number of transactions</strong> counts bank transactions (a typical month had about 3, the most
+        was 16). An expense tracker counts every purchase, so your number is usually much higher. The model treats any number above
+        what it saw in training like the highest number it saw.</li>
+      <li>The <strong>pace estimate</strong> on the Budgets page is simple arithmetic (spent so far ÷ days so far × days in the month),
+        not the machine learning model. Suggested budgets follow your usual spending, so they are realistic rather than a savings target.</li>
+      <li>The <strong>savings goal assumes every month saves the same</strong> as the forecast month. The model predicts only
+        <strong>one month ahead</strong> and is not run again for later months, so the further away the target month, the rougher the
+        projection. Changes in income, prices or habits are not included, and the model learned from Czech bank data from the 1990s.</li>
+      <li><strong>Offline, there is no forecast.</strong> The model runs on the Fynex server, so without a connection to it the forecast,
+        Health Score, savings goal projection, what-if and Insights are not updated. Installing and offline use need HTTPS or
+        localhost, so a plain <code>http://</code> Wi-Fi address works only while connected.</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2 class="card-title"><span class="ms" aria-hidden="true">lock</span>Your data</h2>
+    <p>There is no login and no server database. Your transactions, starting history, budgets, savings goal and settings are stored <strong>only on this device</strong>,
+      in this browser (IndexedDB). They <strong>stay there when you close the tab</strong>, until you delete them with
+      <em>Settings &gt; Delete all my data</em> (or clear this site's data in your browser). You can export them as a backup file.</p>
+    <p>Single transactions are never sent to the server. To calculate a forecast, the browser sends only monthly totals (spending,
+      income, number of transactions and the optional balance). Your savings goal is never sent: it is worked out in the browser. The Quick forecast numbers and the categories you enter manually on Insights are kept in this
+      tab only and are cleared when you close it. The server uses these numbers for the calculation and does not save them to a file
+      or send them anywhere else.</p>
+  </section>
+  <section class="card">
+    <h2 class="card-title"><span class="ms" aria-hidden="true">code</span>How it is built</h2>
+    <p>A <strong>Flask</strong> server (<code>app.py</code>) serves the pages and a small JSON API. The interface is HTML, CSS and
+      JavaScript with <strong>Chart.js</strong> charts. The model logic lives in <code>spending_core.py</code>, which
+      <code>check_features.py</code> tests against the training pipeline. The expense tracker's monthly totals, budgets and pace are
+      worked out in the browser (<code>tracker-core.js</code>), tested by <code>tests/test_tracker.js</code>.</p>
+  </section>
+</div>
+<div class="alert warning"><span class="ms" aria-hidden="true">info</span><div>This app is for <strong>financial awareness only</strong>. It gives rough
+  estimates and is <strong>not financial advice</strong>.</div></div>
+{% endblock %}

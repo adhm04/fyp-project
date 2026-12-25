@@ -1,0 +1,4 @@
+cluster,name,accounts,avg_spend,spend_cv,spend_to_income,cash_share,bills_share,avg_tx,share_of_accounts,test_months_1998,avg_spend_1998,rf_mae_1998,rf_mae_pct_of_spend,overspend_rate_1998,classifier_f1_1998
+1,"C1: Low spenders, volatile, cash-heavy",350,3378.105,1.39,0.597,0.998,0.0,1.5,0.086,4004,8012.0,4979.0,0.621,0.351,0.647
+2,"C2: Low spenders, steady, bill-heavy",1579,5212.394,0.638,0.874,0.484,0.454,3.071,0.39,18947,7934.0,2699.0,0.34,0.342,0.667
+3,"C3: High spenders, steady",2121,22070.155,0.54,0.948,0.83,0.117,3.615,0.524,25439,25972.0,10211.0,0.393,0.359,0.691

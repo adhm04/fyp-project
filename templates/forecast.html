@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% block content %}
+<nav class="source-switch" aria-label="Where the forecast comes from">
+  <a href="/forecast" id="srcTracker"><span class="ms" aria-hidden="true">receipt_long</span>From my transactions</a>
+  <a href="/forecast?quick=1" id="srcQuick"><span class="ms" aria-hidden="true">edit_note</span>Quick forecast (manual entry)</a>
+</nav>
+
+<!-- ============================== FROM MY TRANSACTIONS (default) -->
+<div id="trackerView" class="grid hidden" tabindex="-1">
+  <div class="loading"><span class="spinner" aria-hidden="true"></span>Reading your transactions...</div>
+</div>
+
+<!-- ============================== QUICK FORECAST (manual entry) -->
+<div id="quickMode" class="grid hidden">
+<nav class="steps" id="steps" aria-label="Progress"></nav>
+
+<!-- ============================== INPUT view (#input) -->
+<div id="inputView" class="view" tabindex="-1">
+<section class="card" aria-labelledby="entryTitle">
+  <div class="sticky-progress" id="progressWrap">
+    <div class="progress-label"><span id="progressLabel" aria-live="polite"></span><span class="muted small" id="progressHint"></span></div>
+    <div class="progress" id="progress" role="progressbar" aria-labelledby="progressLabel" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0"><i id="progressBar" style="width:0"></i></div>
+  </div>
+
+  <div class="entry-head">
+    <div>
+      <h2 class="card-title" id="entryTitle"><span class="ms" aria-hidden="true">edit_note</span>Your monthly figures</h2>
+      <p class="note"><span class="ms" aria-hidden="true">info</span><span>One row per month, oldest first, amounts in RM. You need at least 6 complete months.
+        <span class="muted">Tip: press <kbd>Enter</kbd> to jump down a column, <kbd>Tab</kbd> to move across.</span></span></p>
+    </div>
+    <div class="btn-row">
+      <button class="btn" type="button" id="exampleBtn"><span class="ms" aria-hidden="true">description</span>Fill in example numbers</button>
+      <div class="popover-wrap">
+        <button class="btn" type="button" id="sameIncomeBtn" aria-expanded="false" aria-controls="sameIncomePop"><span class="ms" aria-hidden="true">payments</span>Same income every month<span class="ms sm" aria-hidden="true">expand_more</span></button>
+        <div class="popover hidden" id="sameIncomePop" role="dialog" aria-label="Same income every month">
+          <div id="sameIncomeField"></div>
+          <button class="btn btn-primary" type="button" id="applyIncome">Apply to all months</button>
+        </div>
+      </div>
+      <button class="btn btn-ghost" type="button" id="clearBtn"><span class="ms" aria-hidden="true">delete_sweep</span>Clear</button>
+    </div>
+  </div>
+
+  <div class="define">
+    <div><span class="kpi-icon"><span class="ms" aria-hidden="true">shopping_cart</span></span>
+      <span><b>Spending</b>Everything you paid out that month: food, rent, bills, transport, shopping, money sent to family.</span></div>
+    <div><span class="kpi-icon green"><span class="ms" aria-hidden="true">account_balance_wallet</span></span>
+      <span><b>Income</b>Everything you received that month: salary, allowance, PTPTN, part-time or freelance pay.</span></div>
+  </div>
+
+  <table class="entry" id="monthTable">
+    <caption class="sr-only">Monthly spending and income in RM, oldest month first</caption>
+    <thead><tr>
+      <th scope="col"><span class="sr-only">Row</span></th>
+      <th scope="col">Month</th>
+      <th scope="col">Spending (RM)<span class="th-sub">money out</span></th>
+      <th scope="col">Income (RM)<span class="th-sub">money in</span></th>
+      <th scope="col" class="num">Left over<span class="th-sub">income − spending</span></th>
+      <th scope="col"><span class="sr-only">Remove</span></th>
+    </tr></thead>
+    <tbody id="monthRows"></tbody>
+  </table>
+  <button class="btn btn-ghost add-row" type="button" id="addRow"><span class="ms" aria-hidden="true">add_circle</span><span id="addRowText">Add a month</span></button>
+
+  <details class="extra" id="extra">
+    <summary><span class="ms" aria-hidden="true">tune</span><span>Extra detail for <span id="extraMonth">the latest month</span> <em>(optional)</em></span></summary>
+    <div class="extra-body" id="extraBody"></div>
+  </details>
+
+  <div class="preview-panel">
+    <div>
+      <h3 class="card-title" style="margin-bottom:6px"><span class="ms" aria-hidden="true">checklist</span>Ready to forecast?</h3>
+      <ul class="checklist" id="checklist" style="margin-top:8px"></ul>
+    </div>
+    <div><div class="chart-box sm" id="miniChartBox"><canvas id="miniChart"></canvas></div></div>
+    <div class="mini-stats" id="miniStats"></div>
+  </div>
+
+  <div id="formErrors" style="margin-top:16px"></div>
+  <button class="btn btn-primary btn-block" type="button" id="generateBtn" style="margin-top:16px" aria-describedby="generateHint">
+    <span class="ms" aria-hidden="true">query_stats</span>Generate my forecast</button>
+  <p class="note" id="generateHint" style="justify-content:center;margin-top:8px"></p>
+</section>
+</div>
+
+<!-- ============================== RESULTS view (#results) -->
+<div id="resultsView" class="view grid hidden" tabindex="-1" aria-labelledby="resultsTitle">
+  <div class="results-bar">
+    <button class="btn" type="button" id="editBtn"><span class="ms" aria-hidden="true">edit</span>Edit my figures</button>
+    <button class="btn btn-ghost" type="button" id="startOverBtn"><span class="ms" aria-hidden="true">restart_alt</span>Start over</button>
+  </div>
+  <div id="resultsBody" class="grid"></div>
+</div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/forecast.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card" aria-labelledby="whatTitle">
+  <div class="explain">
+    <div class="feature-icon violet"><span class="ms" aria-hidden="true">help</span></div>
+    <div>
+      <h2 class="card-title" id="whatTitle" style="margin-bottom:6px">What is this page?</h2>
+      <p>These are <strong>real, anonymous customers of a Czech bank</strong>: the data Fynex learned from. Their 1998 spending is
+        already known, so you can see <strong>how close the forecasts came to what really happened</strong>.</p>
+      <p class="muted small">{{ "{:,}".format(n_accounts) }} accounts from the Berka dataset (1993–1998), each with at least 12 months of history.
+        Nothing here is your own data, and all amounts are in <strong>Czech koruna (CZK)</strong>, not RM.</p>
+    </div>
+  </div>
+</section>
+<section class="card" aria-labelledby="pickTitle">
+  <div class="grid g-pick">
+    <div class="field">
+      <h2 class="card-title" id="pickTitle" style="margin-bottom:6px"><span class="ms" aria-hidden="true">account_balance</span>Choose a sample account</h2>
+      <label for="accountInput">Account ID</label>
+      <div class="money"><span class="cur" aria-hidden="true">#</span>
+        <input id="accountInput" list="accountList" inputmode="numeric" placeholder="Type or pick an account" autocomplete="off" aria-describedby="accHint">
+        <button class="step" type="button" id="prevAcc" aria-label="Previous account"><span class="ms" aria-hidden="true">chevron_left</span></button>
+        <button class="step" type="button" id="nextAcc" aria-label="Next account"><span class="ms" aria-hidden="true">chevron_right</span></button>
+      </div>
+      <datalist id="accountList"></datalist>
+      <div class="note" id="accHint">Type an ID, pick from the list, or use the arrows to browse.</div>
+    </div>
+  </div>
+</section>
+<div id="account" class="grid"><div class="loading"><span class="spinner" aria-hidden="true"></span>Loading account...</div></div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/accounts.js') }}"></script>
+{% endblock %}

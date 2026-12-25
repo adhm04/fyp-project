@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<div id="bgTop" class="grid" aria-live="polite"></div>
+
+<div class="grid g-32">
+  <section class="card" aria-labelledby="limitsTitle">
+    <h2 class="card-title" id="limitsTitle"><span class="ms" aria-hidden="true">donut_small</span><span id="limitsTitleText">Monthly limits</span></h2>
+    <p class="card-sub">Set a limit for any category. Changes are saved on this device as you type. Leave a box empty for no limit.</p>
+    <ul class="bg-list" id="bgList"><li class="loading"><span class="spinner" aria-hidden="true"></span>Loading your budgets...</li></ul>
+  </section>
+
+  <div class="grid" style="align-content:start">
+    <section class="card" aria-labelledby="totalTitle" id="bgTotal"></section>
+    <section class="card" aria-labelledby="suggestTitle" id="bgSuggest"></section>
+  </div>
+</div>
+
+<div class="note boxed"><span class="ms" aria-hidden="true">info</span><span><strong>How the states and the pace work:</strong>
+  <em>On track</em> = below 80% of the limit, <em>Near limit</em> = 80% to 100%, <em>Over budget</em> = above 100%, using what you have
+  spent so far this month. The <strong>simple pace estimate</strong> is spent so far ÷ days so far (today included) × days in the month.
+  It is simple arithmetic that assumes you keep spending at the same rate. It is <strong>not</strong> the machine learning model.</span></div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/budgets.js') }}"></script>
+{% endblock %}
