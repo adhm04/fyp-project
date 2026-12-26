@@ -196,6 +196,12 @@ if node:
     print("\n".join("    " + line for line in run.stdout.strip().splitlines()))
     assert run.returncode == 0, "tracker tests failed:\n" + run.stdout + run.stderr
     print("OK  tracker logic tests in Node (tests/test_tracker.js)")
+    # CSV bank statement import (static/js/csv-import.js): parsing, dates, amounts, debit/credit, keyword categories,
+    # duplicates, bad rows, limits and the sample file static/samples/sample_bank_statement.csv. Browser only: no server.
+    run = subprocess.run([node, str(BASE / "tests/test_csv_import.js")], capture_output=True, text=True, encoding="utf-8")
+    print("\n".join("    " + line for line in run.stdout.strip().splitlines()))
+    assert run.returncode == 0, "CSV import tests failed:\n" + run.stdout + run.stderr
+    print("OK  CSV import tests in Node (tests/test_csv_import.js)")
 else:
     print("SKIP  tracker logic tests in Node: Node.js is not installed (the checks below use the saved fixture)")
 

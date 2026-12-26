@@ -2,6 +2,9 @@
 {% block content %}
 <div id="txTop" class="grid" aria-live="polite"></div>
 
+<!-- ============================== Import a bank statement (CSV): read only in this browser, never uploaded (transactions-import.js) -->
+<section class="card imp hidden" id="impPanel" aria-labelledby="impTitle" tabindex="-1"></section>
+
 <div class="grid g-tx">
   <!-- ============================== Add / edit -->
   <section class="card tx-form-card" aria-labelledby="formTitle">
@@ -41,6 +44,10 @@
       </div>
     </form>
     <div class="tx-status" id="txStatus"></div>
+    <div class="imp-cta">
+      <button class="btn btn-block" type="button" id="impOpen" aria-controls="impPanel" aria-expanded="false"><span class="ms" aria-hidden="true">upload_file</span>Import bank statement (CSV)</button>
+      <span class="caption">Read only on this device. The file is never uploaded.</span>
+    </div>
   </section>
 
   <!-- ============================== List -->
@@ -62,4 +69,6 @@
 {% endblock %}
 {% block scripts %}
 <script src="{{ url_for('static', filename='js/transactions.js') }}"></script>
+<script src="{{ url_for('static', filename='js/csv-import.js') }}"></script>          <!-- CSV parsing and checks (tested in Node) -->
+<script src="{{ url_for('static', filename='js/transactions-import.js') }}"></script>  <!-- the import steps on this page -->
 {% endblock %}
